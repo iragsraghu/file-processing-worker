@@ -134,3 +134,15 @@ project-root/
 │   │   ├── unreadable_file.xyz
 │   │   ├── log.json
 ```
+
+
+## Sample Folder Example
+```
+  mkdir -p input/r_001 input/r_002
+  echo "hello" > input/r_001/file1.txt
+  echo "world" > input/r_001/file2.pdf
+  echo "broken file" > input/r_001/unreadable_file.xyz
+  chmod 000 input/r_001/unreadable_file.xyz
+  echo "sample" > input/r_002/image.png
+  echo "doc" > input/r_002/notes.docx
+```
